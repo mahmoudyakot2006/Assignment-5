@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- NAV BAR -->
+    
+    <div class="nav-bar h-100">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-text">
+                    <h1>مدبّر</h1>
+                    <p>إدارة أموالك بذكاء</p>
+                </div>
+                <div class="logo-image">
+                    <img src="Image/Icons/coins-solid-full.png" alt="">
+                </div>
+            </div>
+            <div class="list-nav">
+                <ul>
+                    <li>
+                        <span class="li-1">
+                            <div class="text-li">
+                                <p>الصفحة الرئيسية</p>
+                            </div>
+                        <img src="Image/Icons/house-solid-full.png" alt="">
+                        </span>
+                    </li>
+                    <li>
+                        <span class="li-2">
+                            <div class="p-li">
+                                <p>المعاملات</p>
+                            </div>
+                        <img src="Image/Icons/arrow-right-arrow-left-solid-full.png" alt="">
+                        </span>
+                    </li>
+                    <li>
+                        <span class="li-3">
+                            <p>الميزانيات</p>
+                        <img src="Image/Icons/chart-pie-solid-full.png" alt="">
+                        </span>
+                    </li>
+                    <li>
+                        <span class="li-4">
+                            <p>المدخرات</p>
+                        <img src="Image/Icons/piggy-bank-solid.png" alt="">
+                        </span>
+                    </li>
+                    <li>
+                        <span class="li-5">
+                            <p>الفواتير الشهرية</p>
+                        <img src="Image/Icons/file-invoice-dollar-solid-full.png" alt="">
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="buttons-nav">
+                <h3>إجراءات سريعة</h3>
+                <div class="button-nav">
+                    <button>إرسال أموال
+                        <div class="img-button">
+                            <img src="Image/Icons/paper-plane-solid-full.png" alt="">
+                        </div>
+                    </button>
+                </div>
+                <div class="button-nav">
+                    <button>إضافة أموال
+                        <div class="img-button img-button-2">
+                            <img src="Image/Icons/plus-solid-full.png">
+                        </div>
+                    </button>
+                </div>
+                <div class="button-nav button-nav-3">
+                    <button>دفع فاتورة
+                        <div class="img-button img-button-3">
+                            <img src="Image/Icons/receipt-solid-full.png">
+                        </div>
+                    </button>
+                </div>
+                <div class="button-nav button-nav-4">
+                    <button>استثمار
+                        <div class="img-button img-button-4">
+                            <img src="Image/Icons/chart-line-solid-full.png" alt="">
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- header -->
+    
+    <div class="main">
+        <div class="header">
+        <div class="container-main">
+            <div class="grid-header">
+            <div class="profile-header">
+                <div class="account-header">
+                    <div class="image-header">
+                        <img src="Image/avatar-1.jpg" alt="">
+                    </div>
+                    <div class="text-header">
+                        <h4>سيف أسامة</h4>
+                        <p>حساب مميز</p>
+                    </div>
+                </div>
+                <div class="bill">
+                    <span class="notification">
+                        2
+                    </span>
+                    <img src="Image/Icons/bell-regular-full.png" alt="">
+                </div>
+                <div class="search">
+                    <img src="Image/Icons/magnifying-glass-solid-full.png" alt="">
+                </div>
+            </div>
+            <div class="logo logo-header">
+                <div class="gird-logo">
+                    <div class="online-header">
+                        <div class="point-online"></div>
+                        <div class="p-online">
+                            <p>متصل</p>
+                        </div>
+                    </div>
+                <div class="logo-text">
+                    <h1>مدبّر</h1>
+                    <p>إدارة أموالك بذكاء</p>
+                </div>
+                <div class="logo-image image-header">
+                    <img src="Image/Icons/coins-solid-full.png" alt="">
+                </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        
+        <!-- Money -->
+        
+        <div class="money">
+            <div class="container-main">
+                <div class="grid-money">
+                    <div class="expenses ">
+                        <p>المصروفات</p>
+                        <h1>10,000 جنية</h1>
+                        <div class="percentage-change-red">
+                            <span>1.2%-</span>
+                            <img src="Image/Icons/arrow-down-solid-full.png" alt="">
+                        </div>
+                    </div>
+                    <div class="income">
+                        <p>الدخل</p>
+                        <h1>15,000 جنية</h1>
+                        <div class="percentage-change">
+                            <span>8.2%+</span>
+                            <img src="Image/Icons/arrow-UPsolid-full.png" alt="">
+                        </div>
+                    </div>
+                    <div class="balance">
+                        <p>الرصيد الحالي</p>
+                        <h1>8,450 جنية</h1>
+                        <div class="percentage-change">
+                            <span>2.5%+</span>
+                            <img src="Image/Icons/arrow-UPsolid-full.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Payment -->
+        
+        <div class="payment">
+            <div class="container-main">
+                <div class="grid-payment">
+                    
+                    <div class="activites"> 
+                        <h3>الأنشطة الحديثة</h3>
+                        <div class="creat-account">
+                            <img src="Image/Icons/user-plus-solid-full.png" alt="">
+                            <div class="caption-create">
+                                <h4>إنشاء حساب توفير جديد <span class="sp-cap-cre">حساب</span></h4>
+                                <p>تم إنشاء حساب توفير بنك الأهلي بنجاح</p>
+                                <div class="time-create"> 
+                                    <span>منذ ساعة واحدة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="creat-account Add-card">
+                            <img src="Image/Icons/credit-card-solid-full-green.png">
+                            <div class="caption-create">
+                                <h4>إضافة بطاقة جديدة<span class="sp-cap-cre sp-cap-add">بطاقة</span></h4>
+                                <p>تمت إضافة بطاقة Visa الجديدة ****2847</p>
+                                <div class="time-create"> 
+                                    <span>منذ 3 ساعات</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="more-active mt-3 pt-3">
+                            <button>عرض جميع الأنشطة (23)</button>
+                        </div>
+                    </div>
+                    <div class="bills">
+                        <div class="adress-bills">
+                            <h3>الفواتير الشهرية</h3>
+                            <p>  عرض الكل ></p>
+                        </div>
+                        <div class="cap-bills">
+                            <h2>1920 جنية</h2>
+                            <p>إجمالي الفواتير الشهرية</p>
+                        </div>
+                        <div class="grid-bills">
+                            <div class="wifi">
+                                <div class="image-bills">
+                                    <img src="Image/Icons/wifi-solid-full.png" alt="">
+                                </div>
+                                <div class="text-bills">
+                                    <p>إنترنت</p>
+                                    <h5>450 جنية</h5>
+                                    <span class="sp-wiif">
+                                    يستحق في 3 أيام
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="electric">
+                                <div class="image-bills img-bills-elec">
+                                    <img src="Image/Icons/bolt-solid-full.png" alt="">
+                                </div>
+                                <div class="text-bills">
+                                    <p>كهرباء</p>
+                                    <h5>400 جنية</h5>
+                                    <span class="sp-elec">
+                                    يستحق في 5 أيام
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="phone">
+                                <div class="image-bills img-bills-phon">
+                                    <img src="Image/Icons/phone-solid-full.png" alt="">
+                                </div>
+                                <div class="text-bills">
+                                    <p>هاتف</p>
+                                    <h5>290 جنية</h5>
+                                    <span class="sp-phon">
+                                    يستحق في 10 أيام
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="netflix">
+                                <div class="image-bills img-bills-netflix">
+                                    <img src="Image/Icons/tv-solid-full-red.png" alt="">
+                                </div>
+                                <div class="text-bills">
+                                    <p>Netflix</p>
+                                    <h5>780 جنية</h5>
+                                    <span class="sp-netflix">
+                                    يستحق في 15 يوم
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transaction">
+                        <div class="adress-bills adress-transaction">
+                            <h3>المعاملات الأخيرة</h3>
+                            <p>  عرض الكل ></p>
+                        </div>
+                        <div class="table-trans">
+                            <table>
+                                <thead>
+                                    <tr class="border-bottom">
+                                        <th>المعاملة</th>
+                                        <th>الفئة</th>
+                                        <th>التاريخ</th>
+                                        <th>الحالة</th>
+                                        <th>المبلغ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <img src="Image/avatar-2.jpg" alt="">
+                                                <div class="text-colm-1">
+                                                    <h6>محمود النجار</h6>
+                                                    <p>تحويل أموال</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2">
+                                                <img src="Image/Icons/arrow-down-solid-full.png" alt="">
+                                                <span>دخل</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	١٤ أكتوبر ٢٠٢٥	
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 text-success">
+                                                +350 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay">
+                                                    <img src="Image/Icons/utensils-solid-full.png" alt="">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>مطعم Meat moot</h6>
+                                                    <p>دفع مطعم</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2">
+                                                <img src="Image/Icons/utensils-solid-full.png" alt="">
+                                                <span>طعام</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	14 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -2200 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay i-p-2">
+                                                    <img src="Image/Icons/cart-shopping-solid-full-blue.png" alt="">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>مشتريات Amazon</h6>
+                                                    <p>تسوق إلكتروني</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-3">
+                                                <img src="Image/Icons/cart-shopping-solid-full-blue.png" alt="">
+                                                <span>تسوق</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	13 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -1250 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <img src="Image/avatar-1.jpg" alt="">
+                                                <div class="text-colm-1">
+                                                    <h6>عمر المهدي</h6>
+                                                    <p>دفع فاتورة مقسمة</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-4">
+                                                <img src="Image/Icons/users-solid-full.png" alt="">
+                                                <span>فاتورة مقسمة</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	13 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -1400 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <img src="Image/avatar-3.jpg" alt="">
+                                                <div class="text-colm-1">
+                                                    <h6>محمد عوض</h6>
+                                                    <p>دفع عمل حر</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-5 ">
+                                                <img src="Image/Icons/briefcase-solid-full.png" alt="">
+                                                <span>عمل</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	12 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 text-success ">
+                                                +2500 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay i-p-2 i-p-3">
+                                                    <img src="Image/Icons/gas-pump-solid-full.png" alt="">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>محطة وقود Shell</h6>
+                                                    <p>شراء وقود</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-6">
+                                                <img src="Image/Icons/car-solid-full.png" alt="">
+                                                <span>مواصلات</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	12 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4 c4-row-6">
+                                                معلق
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -700 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay i-p-2">
+                                                    <img src="Image/Icons/heart-solid-full-(2).png">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>اشتراك Netflix</h6>
+                                                    <p>اشتراك شهري</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-7">
+                                                <img src="Image/Icons/tv-solid-full-violet.png" alt="">
+                                                <span>ترفيه</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	11 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -780 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay i-p-4">
+                                                    <img src="Image/Icons/dumbbell-solid-full.png">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>نادي FitLife</h6>
+                                                    <p>عضوية شهرية</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-8">
+                                                <img src="Image/Icons/heart-pulse-solid-full.png" alt="">
+                                                <span>صحة</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	10 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -500 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="colm-1">
+                                                <div class="image-pay i-p-5">
+                                                    <img src="Image/Icons/graduation-cap-solid-full.png">
+                                                </div>
+                                                <div class="text-colm-1">
+                                                    <h6>كورس Jonas</h6>
+                                                    <p>دورة تدريبية</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-2 c-row-2 c-row-9">
+                                                <img src="Image/Icons/book-solid-full.png" alt="">
+                                                <span>تعليم</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-3">
+                                            	9 أكتوبر، 2025
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-4">
+                                                مكتمل
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="colm-5 ">
+                                                -250 جنية
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- detalis pay -->
+        
+        <div class="details-pay">
+            <div class="container-main">
+                <div class="grid-container">
+                    <div class="budget">
+                        <div class="adress-bills adress-budget">
+                            <h3>نظرة عامة على الميزانية</h3>
+                            <p>  التفاصيل ></p>
+                        </div>
+                        <div class="all-budget">
+                            <div class="budget-top">
+                                <div class="all-bud">
+                                    <p>إجمالي الميزانية</p>
+                                    <h3>10000 جنية</h3>
+                                </div>
+                                <div class="part-bud">
+                                    <p>المتبقي</p>
+                                    <h3>1750 جنية</h3>
+                                </div>
+                            </div>
+                            <div class="budget-bottom">
+                                <div class="precentage-budget">
+                                    <p>المستخدم: 8250 جنية</p>
+                                    <span>82.5%</span>
+                                </div>
+                                <div class="full-tap">
+                                    <div class="part-tap"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-budget">
+                            <div class="c-b-top">
+                                <div class="image-c-b">
+                                    <img src="Image/Icons/ChatGPT Image Aug 25, 2026, 09_56_29 PM.png" alt="">
+                                </div>
+                                <div class="text-c-b">
+                                    <h6>ترفيه</h6>
+                                    <p>الميزانية: 1500 جنية</p>
+                                </div>
+                            </div>
+                            <div class="c-b-bottom">
+                                <p>750 جنية</p>
+                                <span>متبقي 50%</span>
+                            </div>
+                            <div class="full-tap">
+                                <div class="part-tap p-t-orange"></div>
+                            </div>
+                        </div>
+                        <div class="card-budget">
+                            <div class="c-b-top">
+                                <div class="image-c-b i-c-b-2">
+                                    <img src="Image/Icons/ChatGPT Red  Image Aug 25, 2026, 09_59_14 PM.png" alt="">
+                                </div>
+                                <div class="text-c-b">
+                                    <h6>فواتير</h6>
+                                    <p>الميزانية: 2000 جنية</p>
+                                </div>
+                            </div>
+                            <div class="c-b-bottom c-b-b-2">
+                                <p>2000 جنية</p>
+                                <span>مستخدم 100%</span>
+                            </div>
+                            <div class="full-tap">
+                                <div class="part-tap p-t-red"></div>
+                            </div>
+                        </div>
+                        <div class="card-budget">
+                            <div class="c-b-top">
+                                <div class="image-c-b i-c-b-3">
+                                    <img src="Image/Icons/heart-solid-full.png" alt="">
+                                </div>
+                                <div class="text-c-b">
+                                    <h6>العناية الشخصية</h6>
+                                    <p>الميزانية: 1500 جنية</p>
+                                </div>
+                            </div>
+                            <div class="c-b-bottom c-b-b-3">
+                                <p>1200 جنية</p>
+                                <span>متبقي 20%</span>
+                            </div>
+                            <div class="full-tap">
+                                <div class="part-tap p-t-pink"></div>
+                            </div>
+                        </div>
+                        <div class="card-budget">
+                            <div class="c-b-top">
+                                <div class="image-c-b i-c-b-4">
+                                    <img src="Image/Icons/cart-shopping-solid-full-green.png" alt="">
+                                </div>
+                                <div class="text-c-b">
+                                    <h6>مستلزمات المنزل</h6>
+                                    <p>الميزانية: 5000 جنية</p>
+                                </div>
+                            </div>
+                            <div class="c-b-bottom c-b-b-4">
+                                <p>4300 جنية</p>
+                                <span>متبقي 14%</span>
+                            </div>
+                            <div class="full-tap">
+                                <div class="part-tap p-t-green"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="income-person">
+                        <div class="adress-bills">
+                            <h3>الدخل مقابل المصروفات</h3>
+                            <p>  التحليل  ></p>
+                        </div>
+                        <div class="income-chart">
+                            <div class="inform-chart">
+                                <div class="inform-income">
+                                    <div class="square-income"></div>
+                                    <p>الدخل</p>
+                                </div>
+                                <div class="inform-expenses">
+                                    <div class="square-expenses"></div>
+                                    <p>المصروفات</p>
+                                </div>
+                            </div>
+                            <div class="graph">
+                                <div class="garph-1">
+                                    <div class="colm-color">
+                                        <div class="colm-green" title="Income: $950"></div>
+                                        <div class="colm-red" title="Expenses: $420"></div>
+                                    </div>
+                                    <p>الأسبوع 1</p>
+                                </div>
+                                <div class="garph-1">
+                                    <div class="colm-color">
+                                        <div class="colm-green c-g-2" title="Income: $980"></div>
+                                        <div class="colm-red c-r-2" title="Expenses: $450"></div>
+                                    </div>
+                                    <p>الأسبوع 2</p>
+                                </div>
+                                <div class="garph-1">
+                                    <div class="colm-color">
+                                        <div class="colm-green c-g-3" title="Income: $920"></div>
+                                        <div class="colm-red c-r-3" title="Expenses: $380"></div>
+                                    </div>
+                                    <p>الأسبوع 3</p>
+                                </div>
+                                <div class="garph-1">
+                                    <div class="colm-color">
+                                        <div class="colm-green c-g-4" title="Income: $964"></div>
+                                        <div class="colm-red c-r-4" title="Expenses: $450"></div>
+                                    </div>
+                                    <p>الأسبوع 4</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-summary">
+                        <div class="adress-bills">
+                            <h3>ملخص الحساب</h3>
+                            <p>  التفاصيل  ></p>
+                        </div>
+                        <div class="sum-aocunts">
+                            <div class="acc-prog">
+                                <div class="acc">
+                                    <div class="acc-image">
+                                        <img src="Image/Icons/building-columns-solid-full.png" alt="">
+                                    </div>
+                                    <div class="acc-text">
+                                        <h6>حساب جاري</h6>
+                                        <p>بنك مصر [•••• 4532]</p>
+                                    </div>
+                                </div>
+                                <div class="acc-p">
+                                    <p>8,450 جنية</p>
+                                </div>
+                            </div>
+                            <div class="acc-sav">
+                                <div class="acc">
+                                    <div class="acc-image acc-i-sav">
+                                        <img src="Image/Icons/piggy-bank-00a63e.png" alt="">
+                                    </div>
+                                    <div class="acc-text">
+                                        <h6>حساب التوفير</h6>
+                                        <p>بنك مصر [•••• 8901]</p>
+                                    </div>
+                                </div>
+                                <div class="acc-p">
+                                    <p>297,540 جنية</p>
+                                </div>
+                            </div>
+                            <div class="acc-cred">
+                                <div class="acc">
+                                    <div class="acc-image acc-i-cred">
+                                        <img src="Image/Icons/credit-card-solid-full-violet.png" alt="">
+                                    </div>
+                                    <div class="acc-text">
+                                        <h6>بطاقة ائتمان</h6>
+                                        <p>متاح: 1,850 جنية من 2,500 جنية</p>
+                                    </div>
+                                </div>
+                                <div class="acc-p">
+                                    <p class="text-danger">- 6,000 جنية</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="credit-card">
+                        <div class="adress-bills">
+                            <h3>وسائل الدفع</h3>
+                            <p>  إدارة  ></p>
+                        </div>
+                        <div class="all-card">
+                            <div class="crad-1">
+                                <div class="card-inneer">
+                                    <div class="front-card">
+                                        <div class="basic-card">أساسية</div>
+                                        <div class="adress-f-card">
+                                            <div class="shape-card">
+                                                <div class="child"></div>
+                                            </div>
+                                            <div class="img-card">
+                                                <img src="Image/Icons/cc-visa-brands-solid-full.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="inform-card">
+                                            <div class="num-card">
+                                                •••• •••• •••• <br> 4532
+                                            </div>
+                                            <div class="person-inform-card">
+                                                <div class="name-card">
+                                                    <p>حامل البطاقة </p>
+                                                    <h6>سيف أسامة</h6>
+                                                </div>
+                                                <div class="time-card">
+                                                    <p>تنتهي</p>
+                                                    <h6>12/26</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="back-card">
+                                        <div class="tabe-card"></div>
+                                        <div class="p-b-card">
+                                            توقيع معتمد - غير صالحة بدون توقيع
+                                        </div>
+                                        <div class="num-b-card">
+                                            <div class="hide-tap"></div>
+                                            <p>4532</p>
+                                        </div>
+                                        <div class="cvv">
+                                            <div class="div"></div>
+                                            <div>
+                                                <div class="text-cvv">CVV</div>
+                                                <div class="num-cvv">123</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="crad-1">
+                                <div class="card-inneer">
+                                    <div class="front-card f-c-2">
+                                        <div class="adress-f-card">
+                                            <div class="shape-card s-c-2">
+                                                <div class="child c-2"></div>
+                                            </div>
+                                            <div class="img-card">
+                                                <img src="Image/Icons/cc-mastercard-brands-solid-full.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="inform-card">
+                                            <div class="num-card">
+                                                •••• •••• •••• <br> 8901
+                                            </div>
+                                            <div class="person-inform-card">
+                                                <div class="name-card">
+                                                    <p>حامل البطاقة </p>
+                                                    <h6>سيف أسامة</h6>
+                                                </div>
+                                                <div class="time-card">
+                                                    <p>تنتهي</p>
+                                                    <h6>08/27</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="back-card">
+                                        <div class="tabe-card"></div>
+                                        <div class="p-b-card">
+                                            توقيع معتمد - غير صالحة بدون توقيع
+                                        </div>
+                                        <div class="num-b-card">
+                                            <div class="hide-tap"></div>
+                                            <p>8901</p>
+                                        </div>
+                                        <div class="cvv">
+                                            <div class="div"></div>
+                                            <div>
+                                                <div class="text-cvv">CVV</div>
+                                                <div class="num-cvv">456</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="crad-1 c-1-3">
+                                <div class="card-inneer">
+                                    <div class="front-card f-c-3">
+                                        <div class="adress-f-card">
+                                            <div class="shape-card s-c-3">
+                                                <div class="child c-3"></div>
+                                            </div>
+                                            <div class="img-card">
+                                                <img src="Image/Icons/paypal-brands-solid-full.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="inform-card">
+                                            <div class="num-card">
+                                                حساب Paypal
+                                            </div>
+                                            <div class="person-inform-card">
+                                                <div class="name-card">
+                                                    <p>الإيميل</p>
+                                                    <h6>seif@example.com</h6>
+                                                </div>
+                                                <div class="time-card">
+                                                    <p>الحالة</p>
+                                                    <h6 class="text-success">موثق</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="back-card">
+                                        <div class="tabe-card"></div>
+                                        <div class="p-b-card">
+                                            توقيع معتمد - غير صالحة بدون توقيع
+                                        </div>
+                                        <div class="num-b-card">
+                                            <div class="hide-tap"></div>
+                                            <p>PP01</p>
+                                        </div>
+                                        <div class="cvv">
+                                            <div class="div"></div>
+                                            <div>
+                                                <div class="text-cvv">ID</div>
+                                                <div class="num-cvv">PP-01</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
